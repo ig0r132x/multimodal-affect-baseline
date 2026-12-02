@@ -1,0 +1,9 @@
+# E5: does the model agree with human raters as much as humans agree with the
+# intended emotion? Each CREMA-D rating condition is matched to the model that
+# saw the same signals.
+extends: ../cremad.yaml
+experiment: e5_human_agreement
+
+model: logreg
+modalities: [face, eyes, voice]
+label_set: shared6

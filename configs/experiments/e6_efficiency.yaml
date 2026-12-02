@@ -1,0 +1,8 @@
+# E6: what does the pipeline cost on a CPU, per stage and per clip?
+# Not implemented yet: it times the extraction stages over the raw clips.
+extends: ../ravdess.yaml
+experiment: e6_efficiency
+
+modalities: [face, eyes, voice]
+n_clips: 50
+repeats: 3

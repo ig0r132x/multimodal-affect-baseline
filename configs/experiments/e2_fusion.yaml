@@ -1,0 +1,16 @@
+# E2: does fusion help, and which strategy works best?
+extends: ../ravdess.yaml
+experiment: e2_fusion
+
+models: [logreg, gbdt]
+modalities: [face, eyes, voice]
+label_set: ravdess8
+
+# Ablation: every pair, then all three.
+combinations:
+  - [face, voice]
+  - [face, eyes]
+  - [eyes, voice]
+  - [face, eyes, voice]
+
+late_fusion_strategies: [mean, weighted, stacking]

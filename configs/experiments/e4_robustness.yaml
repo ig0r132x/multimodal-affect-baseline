@@ -1,0 +1,14 @@
+# E4: how far does performance fall under audio noise and degraded video?
+# Not implemented yet: it needs a second extraction pass over the raw clips.
+extends: ../ravdess.yaml
+experiment: e4_robustness
+
+models: [logreg, gbdt]
+modalities: [face, eyes, voice]
+label_set: ravdess8
+
+degradations:
+  audio_snr_db: [20, 10, 0]
+  video_blur_sigma: [1.0, 2.0, 4.0]
+  video_scale: [0.5, 0.25, 0.125]
+  video_occlusion: [0.15, 0.3]

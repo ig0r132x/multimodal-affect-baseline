@@ -1,0 +1,16 @@
+# CREMA-D: cross-dataset test set and the human-rating comparison.
+dataset: cremad
+seed: 20270110
+
+paths:
+  root: data/cremad/VideoFlash
+  demographics: data/cremad/VideoDemographics.csv
+  human_ratings: data/cremad/processedResults/summaryTable.csv
+  features: data/features
+  face_model: models/face_landmarker.task
+
+modalities: [face, eyes, voice]
+label_set: shared6
+
+extraction:
+  max_fps: 15.0

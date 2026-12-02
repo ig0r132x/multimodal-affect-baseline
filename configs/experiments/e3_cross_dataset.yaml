@@ -1,0 +1,9 @@
+# E3: train on RAVDESS, test on CREMA-D, using the six shared emotions.
+extends: ../ravdess.yaml
+experiment: e3_cross_dataset
+
+train_dataset: ravdess
+test_dataset: cremad
+models: [logreg, gbdt]
+modalities: [face, eyes, voice]
+label_set: shared6

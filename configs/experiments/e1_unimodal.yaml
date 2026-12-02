@@ -1,0 +1,7 @@
+# E1: how much does each modality achieve on its own?
+extends: ../ravdess.yaml
+experiment: e1_unimodal
+
+models: [majority, logreg, gbdt, mlp]
+modalities: [face, eyes, voice]
+label_set: ravdess8

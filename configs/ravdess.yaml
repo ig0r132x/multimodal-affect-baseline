@@ -1,0 +1,23 @@
+# RAVDESS: training and speaker-independent cross-validation.
+dataset: ravdess
+seed: 20270110
+
+paths:
+  root: data/ravdess
+  features: data/features
+  folds: splits/ravdess_folds.csv
+  face_model: models/face_landmarker.task
+
+# Speech only; the song subset is a different task and is out of scope for v0.1.
+vocal_channel: speech
+av_modality: full_av
+
+modalities: [face, eyes, voice]
+label_set: ravdess8
+
+splits:
+  n_folds: 6
+  seed: 20270110
+
+extraction:
+  max_fps: 15.0
